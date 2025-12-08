@@ -51,7 +51,7 @@ const ProjectDetail: React.FC = () => {
           <div className="lg:col-span-8 space-y-12">
             {project.description && (
               <div>
-                <h3 className="text-[10px] font-bold uppercase tracking-widest text-neutral-400 mb-3">About</h3>
+                <h3 className="text-[10px] font-bold uppercase tracking-widest text-neutral-400 mb-3">Mission</h3>
                 <p className="text-base md:text-lg text-neutral-700 leading-relaxed">{project.description}</p>
               </div>
             )}
@@ -149,10 +149,17 @@ const ProjectDetail: React.FC = () => {
 
       <Link 
         to={`/portfolio/${nextProject.slug}`}
-        className="block w-full bg-neutral-900 text-white py-16 px-6 text-center group hover:bg-black transition-colors"
+        className="block w-full bg-neutral-900 text-white py-8 px-6 group hover:bg-black transition-colors"
       >
-        <span className="text-[10px] font-mono uppercase tracking-widest text-neutral-500 block mb-2">Next</span>
-        <h2 className="text-3xl md:text-5xl font-bold tracking-tighter">{nextProject.title.toUpperCase()}</h2>
+        <div className="flex items-center gap-6 max-w-4xl mx-auto">
+          <div className="w-24 h-16 bg-neutral-800 overflow-hidden flex-shrink-0">
+            <img src={nextProject.image} alt={nextProject.title} className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" />
+          </div>
+          <div className="text-left">
+            <span className="text-[10px] font-mono uppercase tracking-widest text-neutral-500 block mb-1">Next</span>
+            <h2 className="text-xl md:text-2xl font-bold tracking-tighter">{nextProject.title.toUpperCase()}</h2>
+          </div>
+        </div>
       </Link>
     </div>
   );
