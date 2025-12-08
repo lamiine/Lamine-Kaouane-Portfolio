@@ -63,29 +63,27 @@ const Portfolio: React.FC = () => {
         <span className="text-[10px] font-mono text-neutral-400">{filteredProjects.length}</span>
       </div>
       
-      <div className="border-y border-neutral-200 py-2.5 mb-4 flex items-center justify-end gap-4">
-        <div className="relative w-48">
+      <div className="border-y border-neutral-200 py-2 mb-3 flex items-center justify-end gap-3">
+        <div className="relative w-40">
           <input 
             type="text" 
             placeholder="Search..." 
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            className="w-full bg-transparent border-b border-neutral-200 focus:border-neutral-400 pb-1.5 text-xs focus:outline-none placeholder:text-neutral-400 placeholder:uppercase placeholder:text-[9px] placeholder:tracking-widest pr-5 transition-colors"
+            className="w-full bg-transparent border-b border-neutral-200 focus:border-neutral-400 pb-1 text-[11px] focus:outline-none placeholder:text-neutral-400 placeholder:uppercase placeholder:text-[9px] pr-4 transition-colors"
           />
-          <Search size={12} className="absolute right-0 top-1/2 -translate-y-1/2 text-neutral-400 -mt-0.5" />
+          <Search size={10} className="absolute right-0 top-1/2 -translate-y-1/2 text-neutral-400 -mt-0.5" />
         </div>
-
         <button 
           onClick={() => setShowFilters(!showFilters)}
-          className={`flex items-center gap-1.5 text-[9px] font-bold uppercase tracking-widest transition-colors ${showFilters ? 'text-neutral-900' : 'text-neutral-500 hover:text-neutral-900'}`}
+          className={`flex items-center gap-1 text-[9px] font-bold uppercase tracking-widest transition-colors ${showFilters ? 'text-neutral-900' : 'text-neutral-500 hover:text-neutral-900'}`}
         >
-          <SlidersHorizontal size={10} />
+          <SlidersHorizontal size={9} />
           Filter
         </button>
-
         {hasActiveFilters && (
-          <button onClick={clearFilters} className="text-[9px] font-bold uppercase tracking-widest text-red-500 hover:text-red-700 transition-colors">
-            <X size={10} />
+          <button onClick={clearFilters} className="text-red-500 hover:text-red-700 transition-colors">
+            <X size={9} />
           </button>
         )}
       </div>
