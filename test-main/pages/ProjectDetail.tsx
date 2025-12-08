@@ -46,20 +46,10 @@ const ProjectDetail: React.FC = () => {
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
           <div className="lg:col-span-8 space-y-12">
-            {(project.challenge || project.solution) && (
-              <div className="space-y-8">
-                {project.challenge && (
-                  <div>
-                    <h3 className="text-[10px] font-bold uppercase tracking-widest text-neutral-400 mb-3">Challenge</h3>
-                    <p className="text-base md:text-lg text-neutral-700 leading-relaxed">{project.challenge}</p>
-                  </div>
-                )}
-                {project.solution && (
-                  <div>
-                    <h3 className="text-[10px] font-bold uppercase tracking-widest text-neutral-400 mb-3">Solution</h3>
-                    <p className="text-base md:text-lg text-neutral-700 leading-relaxed">{project.solution}</p>
-                  </div>
-                )}
+            {project.description && (
+              <div>
+                <h3 className="text-[10px] font-bold uppercase tracking-widest text-neutral-400 mb-3">About</h3>
+                <p className="text-base md:text-lg text-neutral-700 leading-relaxed">{project.description}</p>
               </div>
             )}
 
