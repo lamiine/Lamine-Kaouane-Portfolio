@@ -39,7 +39,7 @@ const ProjectDetail: React.FC = () => {
           <div><span className="text-neutral-400">Category</span><br/><span className="font-bold text-neutral-900">{project.category}</span></div>
           <div><span className="text-neutral-400">Status</span><br/><span className="font-bold text-neutral-900">{project.status}</span></div>
           {project.services && project.services.length > 0 && (
-            <div><span className="text-neutral-400">Services</span><br/><span className="font-bold text-neutral-900">{project.services.join(', ')}</span></div>
+            <div><span className="text-neutral-400">Related Service</span><br/><span className="font-bold text-neutral-900">{project.services[0]}</span></div>
           )}
         </div>
 
