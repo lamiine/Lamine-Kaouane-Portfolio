@@ -102,12 +102,21 @@ const ProjectDetail: React.FC = () => {
                       <h4 className="text-xl font-bold mb-3">{process[activeStep]?.title}</h4>
                       <p className="text-sm text-neutral-600 leading-relaxed mb-4">{process[activeStep]?.description}</p>
                       {process[activeStep]?.keywords && process[activeStep].keywords.length > 0 && (
-                        <div className="flex flex-wrap gap-2">
+                        <div className="flex flex-wrap gap-2 mb-4">
                           {process[activeStep].keywords.map((keyword, i) => (
                             <span key={i} className="px-2 py-1 bg-neutral-100 text-[10px] font-medium uppercase tracking-wide">{keyword}</span>
                           ))}
                         </div>
                       )}
+                      <div className="grid grid-cols-2 gap-3 text-[10px]">
+                        {project.services && project.services.length > 0 && (
+                          <div><span className="text-neutral-400 uppercase tracking-widest">Related Service</span><br/><span className="font-bold text-neutral-900">{project.services[0]}</span></div>
+                        )}
+                        <div><span className="text-neutral-400 uppercase tracking-widest">Client</span><br/><span className="font-bold text-neutral-900">{project.client || 'N/A'}</span></div>
+                        <div><span className="text-neutral-400 uppercase tracking-widest">Industry</span><br/><span className="font-bold text-neutral-900">{project.industry}</span></div>
+                        <div><span className="text-neutral-400 uppercase tracking-widest">Category</span><br/><span className="font-bold text-neutral-900">{project.category}</span></div>
+                        <div><span className="text-neutral-400 uppercase tracking-widest">Status</span><br/><span className="font-bold text-neutral-900">{project.status}</span></div>
+                      </div>
                     </div>
                   </div>
                 ) : (
