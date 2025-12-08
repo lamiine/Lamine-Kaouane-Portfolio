@@ -9,7 +9,6 @@ const ServiceDetail: React.FC = () => {
 
   if (!service) return <div className="pt-40 px-12">Service not found</div>;
 
-  // Filter projects related to this service (mock logic: just match random ones for now or add category logic)
   const relatedProjects = PROJECTS.slice(0, 2); 
 
   return (
@@ -22,24 +21,25 @@ const ServiceDetail: React.FC = () => {
         {service.title}
       </h1>
 
-      <div className="grid grid-cols-1 md:grid-cols-12 gap-12 mb-24">
-        <div className="md:col-span-8">
-          <p className="text-xl md:text-2xl leading-relaxed font-light text-neutral-800">
-            {service.fullDescription}
-          </p>
-          <div className="mt-12">
-             <h3 className="text-sm font-bold uppercase tracking-widest mb-6">Deliverables</h3>
-             <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
-               {service.features.map(feature => (
-                 <li key={feature} className="flex items-center gap-3 text-neutral-600 border-b border-neutral-100 pb-3">
-                   <span className="w-1.5 h-1.5 bg-neutral-900 rounded-full" />
-                   {feature}
-                 </li>
-               ))}
-             </ul>
-          </div>
+      <p className="text-xl md:text-2xl leading-relaxed font-light text-neutral-800 max-w-3xl mb-16">
+        {service.fullDescription}
+      </p>
+
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mb-24">
+        <div>
+          <h3 className="text-sm font-bold uppercase tracking-widest mb-2">Deliverables</h3>
+          <p className="text-xs text-neutral-400 mb-6">*depending on the product/package you take</p>
+          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            {service.features.map(feature => (
+              <li key={feature} className="flex items-center gap-3 text-neutral-600 border-b border-neutral-100 pb-3">
+                <span className="w-1.5 h-1.5 bg-neutral-900 rounded-full" />
+                {feature}
+              </li>
+            ))}
+          </ul>
         </div>
-        <div className="md:col-span-4 bg-neutral-50 p-8 h-fit">
+        
+        <div className="bg-neutral-50 p-8 h-fit">
           <h3 className="text-sm font-bold uppercase tracking-widest mb-4">Why this matters</h3>
           <p className="text-neutral-600 text-sm leading-relaxed">
             In a saturated digital landscape, {service.title.toLowerCase()} is crucial for distinguishing your brand and ensuring operational efficiency. 
