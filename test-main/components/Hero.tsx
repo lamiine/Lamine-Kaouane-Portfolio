@@ -13,18 +13,13 @@ const Hero: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-4 w-full border-t border-neutral-900 pt-6">
           <div className="col-span-1 md:col-span-4">
             <p className="text-xs md:text-sm font-medium uppercase tracking-wide text-neutral-500">
-              Based in Zurich
+              Based in Algiers, Design Worldwide
             </p>
           </div>
-          <div className="col-span-1 md:col-span-4">
-            <p className="text-base md:text-lg font-light leading-snug text-neutral-800 max-w-md">
-              Crafting digital products with Swiss precision and modern aesthetics. 
-              Focusing on the intersection of rigorous design and scalable code.
+          <div className="col-span-1 md:col-span-8">
+            <p className="text-base md:text-lg font-light leading-snug text-neutral-800 max-w-lg">
+              Helping companies, business owners, and marketers design brands.
             </p>
-          </div>
-          <div className="col-span-1 md:col-span-4 flex justify-start md:justify-end items-start">
-             <span className="animate-pulse w-2 h-2 bg-green-500 rounded-full mt-2 mr-2"></span>
-             <span className="text-sm font-medium text-neutral-500">Available for Q4 2024</span>
           </div>
         </div>
       </div>
