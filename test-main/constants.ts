@@ -130,11 +130,25 @@ export const PROJECTS: Project[] = [
 
 export const SERVICES: Service[] = [
   {
-    id: 'creative-branding',
-    title: 'Creative Branding',
-    shortDescription: 'Visual identity and graphic design for modern brands.',
-    fullDescription: 'Crafting distinctive brand identities that resonate with audiences. I create cohesive visual systems including logos, typography, color palettes, and brand guidelines that communicate your unique value and personality.',
-    features: ['Logo Design', 'Visual Identity', 'Brand Strategy', 'Typography', 'Color Systems', 'Brand Guidelines']
+    id: 'brand-identity',
+    title: 'Brand Identity',
+    shortDescription: 'Complete visual identity systems for distinctive brands.',
+    fullDescription: 'Developing cohesive brand identities from the ground up. I craft logos, define color palettes, select typography, and create comprehensive brand guidelines that ensure consistency across all touchpoints.',
+    features: ['Logo Design', 'Color Palettes', 'Typography Systems', 'Brand Guidelines']
+  },
+  {
+    id: 'graphic-design',
+    title: 'Graphic Design',
+    shortDescription: 'Print and digital assets that communicate with clarity.',
+    fullDescription: 'Creating impactful visual materials for both print and digital media. From business cards and brochures to social media graphics and presentations, I design assets that reinforce your brand message.',
+    features: ['Print Design', 'Marketing Collateral', 'Social Media Graphics', 'Presentations']
+  },
+  {
+    id: 'brand-strategy',
+    title: 'Brand Strategy',
+    shortDescription: 'Strategic positioning and visual direction for your brand.',
+    fullDescription: 'Defining your brand\'s unique positioning, voice, and visual direction. I help you understand your audience and craft a strategy that differentiates you in the market while staying true to your core values.',
+    features: ['Brand Positioning', 'Visual Direction', 'Audience Research', 'Competitive Analysis']
   }
 ];
 
