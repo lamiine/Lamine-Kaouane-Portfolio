@@ -40,11 +40,11 @@ const Contact: React.FC<FooterProps> = ({ simple }) => {
           <div>
             <h4 className="text-[10px] font-bold uppercase tracking-widest text-neutral-500 mb-4">Services</h4>
             <div className="flex flex-col gap-3">
-              <span className="text-sm text-neutral-400">Visual Identity</span>
-              <span className="text-sm text-neutral-400">Packaging</span>
-              <span className="text-sm text-neutral-400">Graphic Design</span>
-              <span className="text-sm text-neutral-400">Brand Strategy</span>
-              <span className="text-sm text-neutral-400">AI Image Prompting</span>
+              <Link to="/services/visual-identity" className="text-sm text-neutral-400 hover:text-white transition-colors">Visual Identity</Link>
+              <Link to="/services/packaging" className="text-sm text-neutral-400 hover:text-white transition-colors">Packaging</Link>
+              <Link to="/services/graphic-design" className="text-sm text-neutral-400 hover:text-white transition-colors">Graphic Design</Link>
+              <Link to="/services/brand-strategy" className="text-sm text-neutral-400 hover:text-white transition-colors">Brand Strategy</Link>
+              <Link to="/services/ai-image-prompting" className="text-sm text-neutral-400 hover:text-white transition-colors">AI Image Prompting</Link>
             </div>
           </div>
 
