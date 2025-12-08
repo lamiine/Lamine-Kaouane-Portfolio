@@ -106,7 +106,7 @@ const ProjectDetail: React.FC = () => {
                     </button>
                   ))}
                 </div>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
                   {process[activeStep]?.image && (
                     <div className="aspect-[16/10] bg-neutral-100 overflow-hidden">
                       <img 
@@ -120,6 +120,26 @@ const ProjectDetail: React.FC = () => {
                     <span className="text-[10px] font-mono text-neutral-400 mb-2">Step {process[activeStep]?.step}</span>
                     <h4 className="text-xl font-bold mb-3">{process[activeStep]?.title}</h4>
                     <p className="text-sm text-neutral-600 leading-relaxed">{process[activeStep]?.description}</p>
+                  </div>
+                </div>
+                <div className="mt-8">
+                  <h3 className="text-[10px] font-bold uppercase tracking-widest text-neutral-400 mb-4">Gallery</h3>
+                  <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
+                    {process.filter(step => step.image).map((step, idx) => (
+                      <div 
+                        key={idx} 
+                        onClick={() => setActiveStep(process.findIndex(p => p.step === step.step))}
+                        className={`aspect-square bg-neutral-100 overflow-hidden cursor-pointer transition-all ${
+                          process[activeStep]?.step === step.step ? 'ring-2 ring-neutral-900' : 'hover:opacity-80'
+                        }`}
+                      >
+                        <img 
+                          src={step.image} 
+                          alt={step.title} 
+                          className="w-full h-full object-cover"
+                        />
+                      </div>
+                    ))}
                   </div>
                 </div>
               </div>
