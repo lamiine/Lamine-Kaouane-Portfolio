@@ -160,19 +160,6 @@ const ProjectDetail: React.FC = () => {
               </div>
             )}
 
-            {project.metrics && project.metrics.length > 0 && (
-              <div className="bg-neutral-50 p-6 border border-neutral-200">
-                <h3 className="text-[10px] font-bold uppercase tracking-widest text-neutral-400 mb-4">Results</h3>
-                <div className="space-y-4">
-                  {project.metrics.map((metric, i) => (
-                    <div key={i}>
-                      <div className="text-2xl font-bold">{metric.value}</div>
-                      <div className="text-[10px] text-neutral-500 uppercase">{metric.label}</div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            )}
 
             {project.link && (
               <a href={project.link} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-[10px] font-bold uppercase tracking-widest hover:gap-4 transition-all">
