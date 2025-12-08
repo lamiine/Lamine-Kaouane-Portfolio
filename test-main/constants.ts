@@ -1,6 +1,4 @@
-import { Project, SocialLink, Service, ExpertiseItem, TimelineItem, EducationItem, LanguageItem } from './types';
-
-export const PORTFOLIO_OWNER = "Lamine Kaouane";
+import { Project, SocialLink, Service } from './types';
 
 export const PROJECTS: Project[] = [
   {
@@ -167,51 +165,6 @@ export const SERVICES: Service[] = [
 ];
 
 export const BIO = `I am an analytical and creative professional with experience spanning operations research, data science, logistics coordination, and branding. I specialize in turning complex operational challenges into structured, scalable solutions—while also bringing a strong creative eye for visual identity and digital design.`;
-
-export const EXPERIENCE: TimelineItem[] = [
-  { role: 'Sales & Operations Coordinator', company: 'Aquaplaque (Plafond System)' },
-  { role: 'Sales Coordinator', company: 'SARL K-Motors (Toyota)' },
-  { role: 'Operations Research Engineer', company: 'NCC Environment' },
-  { role: 'Engineer in Charge of Studies', company: 'Numilog' },
-  { role: 'Owner & Co-Founder', company: 'Sneakerz Nation' },
-  { role: 'Operations Research Intern', company: 'BRENCO (City Locker algorithm)' },
-  { role: 'Brand Designer & Creative Consultant', company: 'Freelance' }
-];
-
-export const EDUCATION: EducationItem[] = [
-  { degree: "Master’s degree in Operations Research", institution: "USTHB" },
-  { degree: "Bachelor's degree in Operations Research", institution: "USTHB" },
-  { degree: "IBM Data Science Coursework", institution: "Ongoing" },
-  { degree: "Additional applied industry training", institution: "Optimization and decision systems" }
-];
-
-export const CERTIFICATIONS: string[] = [
-  "Python Data Associate – DataCamp",
-  "Lean Six Sigma Yellow Belt – Management & Strategy Institute",
-  "Microsoft Power BI Fundamentals",
-  "Problem-Solving Mastery – Zero to Mastery Academy"
-];
-
-export const EXPERTISE: ExpertiseItem[] = [
-  {
-    category: 'Technical Skills',
-    items: ['Python', 'Power BI', 'Excel (Advanced)', 'Cplex', 'Matlab', 'R', 'SQL', 'Linear Programming', 'Simulation', 'Data Visualization']
-  },
-  {
-    category: 'Process Skills',
-    items: ['Operations Research', 'Lean Six Sigma', 'Process Mapping & Analysis', 'Workflow Optimization', 'Data Modeling', 'KPI Development', 'Performance Engineering']
-  },
-  {
-    category: 'Soft Skills',
-    items: ['Problem Solving', 'Analytical Thinking', 'Communication', 'Leadership', 'Creativity', 'Adaptability', 'Collaboration']
-  }
-];
-
-export const LANGUAGES: LanguageItem[] = [
-  { language: 'Arabic', proficiency: 'Native' },
-  { language: 'English', proficiency: 'Advanced' },
-  { language: 'French', proficiency: 'Advanced' }
-];
 
 export const SOCIALS: SocialLink[] = [
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/lamiine/' },
