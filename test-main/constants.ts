@@ -134,7 +134,14 @@ export const SERVICES: Service[] = [
     title: 'Visual Identity',
     shortDescription: 'Complete visual identity systems for distinctive brands.',
     fullDescription: 'Developing cohesive brand identities from the ground up. I craft logos, define color palettes, select typography, and create comprehensive brand guidelines that ensure consistency across all touchpoints. Deliverables are tailored to each product and its specific needs.',
-    features: ['Logo Design', 'Color Palettes', 'Typography Systems', 'Brand Guidelines', 'Iconography', 'Patterns', 'Packaging', 'Catalogs', 'Stationery Design', 'Business Cards', 'Letterheads', 'Signage', 'Vehicle Wraps', 'Merchandise']
+    features: ['Logo Design', 'Color Palettes', 'Typography Systems', 'Brand Guidelines', 'Iconography', 'Patterns', 'Catalogs', 'Stationery Design', 'Business Cards', 'Letterheads', 'Signage', 'Vehicle Wraps', 'Merchandise']
+  },
+  {
+    id: 'packaging',
+    title: 'Packaging',
+    shortDescription: 'Distinctive packaging design that stands out on the shelf.',
+    fullDescription: 'Creating packaging that captures attention and communicates your brand story. From concept to production-ready files, I design packaging solutions that protect your product while elevating your brand presence.',
+    features: ['Product Packaging', 'Box Design', 'Label Design', 'Bag Design', 'Bottle & Container Design', 'Gift Packaging', 'Food Packaging', 'Retail Packaging', 'Eco-Friendly Packaging', 'Luxury Packaging', 'Shipping Boxes', 'Packaging Mockups']
   },
   {
     id: 'graphic-design',
