@@ -80,8 +80,8 @@ const Contact: React.FC<FooterProps> = ({ simple }) => {
           <div>
             <h4 className="text-[10px] font-bold uppercase tracking-widest text-neutral-500 mb-4">Location</h4>
             <div className="flex flex-col gap-3">
-              <span className="text-sm text-neutral-400">Algeria</span>
-              <span className="text-sm text-neutral-400">Available Worldwide</span>
+              <span className="text-sm text-neutral-400">Based in Algiers</span>
+              <span className="text-sm text-neutral-400">Design Worldwide</span>
               <span className="text-sm text-neutral-400 mt-2">
                 Local time: {new Date().toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', timeZone: 'Africa/Algiers' })}
               </span>
