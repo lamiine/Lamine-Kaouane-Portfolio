@@ -5,14 +5,12 @@ import { PROJECTS, SERVICES } from '../constants';
 import { ArrowRight } from 'lucide-react';
 
 const Home: React.FC = () => {
-  // Show 3 projects to fit the 3-column grid perfectly
   const featuredProjects = PROJECTS.slice(0, 3);
 
   return (
     <div className="w-full">
       <Hero />
       
-      {/* Services Preview - Dark Theme */}
       <section className="px-6 md:px-12 py-24 bg-neutral-900 text-white">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12">
           <div className="md:col-span-4">
@@ -32,7 +30,6 @@ const Home: React.FC = () => {
         </div>
       </section>
 
-      {/* Work Preview (Selected Work) */}
       <section className="px-6 md:px-12 py-20 bg-neutral-50">
          <div className="flex justify-between items-end mb-10">
             <h2 className="text-sm font-bold uppercase tracking-widest text-neutral-900">Selected Work</h2>
@@ -41,7 +38,6 @@ const Home: React.FC = () => {
             </Link>
          </div>
          
-         {/* 3 Columns Layout */}
          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
             {featuredProjects.map(project => (
               <Link to={`/portfolio/${project.slug}`} key={project.id} className="group block">
@@ -55,7 +51,6 @@ const Home: React.FC = () => {
          </div>
       </section>
 
-      {/* About Preview */}
       <section className="px-6 md:px-12 py-24 flex flex-col items-center text-center">
          <p className="text-2xl md:text-4xl font-light leading-tight max-w-3xl mb-8">
            "Design is not just what it looks like and feels like. Design is how it works."

@@ -102,9 +102,9 @@ const ProjectDetail: React.FC = () => {
                       <span className="text-[10px] font-mono text-neutral-400 mb-2">Step {process[activeStep]?.step}</span>
                       <h4 className="text-xl font-bold mb-3">{process[activeStep]?.title}</h4>
                       <p className="text-sm text-neutral-600 leading-relaxed mb-4">{process[activeStep]?.description}</p>
-                      {process[activeStep]?.keywords && process[activeStep].keywords.length > 0 && (
+                      {process[activeStep]?.keywords && process[activeStep].keywords!.length > 0 && (
                         <div className="flex flex-wrap gap-2">
-                          {process[activeStep].keywords.map((keyword, i) => (
+                          {process[activeStep].keywords!.map((keyword, i) => (
                             <span key={i} className="px-2 py-1 bg-neutral-100 text-[10px] font-medium uppercase tracking-wide">{keyword}</span>
                           ))}
                         </div>
@@ -139,10 +139,18 @@ const ProjectDetail: React.FC = () => {
           </div>
 
           <div className="lg:col-span-4 space-y-8">
-            {project.link && (
-              <a href={project.link} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-[10px] font-bold uppercase tracking-widest hover:gap-4 transition-all">
-                View Live <ArrowRight size={12} />
-              </a>
+            {project.metrics && project.metrics.length > 0 && (
+              <div>
+                <h3 className="text-[10px] font-bold uppercase tracking-widest text-neutral-400 mb-4">Results</h3>
+                <div className="space-y-3">
+                  {project.metrics.map((metric, idx) => (
+                    <div key={idx} className="flex justify-between items-center border-b border-neutral-100 pb-2">
+                      <span className="text-sm text-neutral-600">{metric.label}</span>
+                      <span className="text-lg font-bold">{metric.value}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
             )}
           </div>
         </div>
