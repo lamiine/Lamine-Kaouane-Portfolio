@@ -6,6 +6,7 @@ import { ArrowLeft, ArrowRight } from 'lucide-react';
 const ProjectDetail: React.FC = () => {
   const { slug } = useParams();
   const [currentImage, setCurrentImage] = useState(0);
+  const [activeStep, setActiveStep] = useState(0);
   
   const projectIndex = PROJECTS.findIndex(p => p.slug === slug);
   const project = PROJECTS[projectIndex];
@@ -14,11 +15,13 @@ const ProjectDetail: React.FC = () => {
   useEffect(() => {
     window.scrollTo(0, 0);
     setCurrentImage(0);
+    setActiveStep(0);
   }, [slug]);
 
   if (!project) return <div className="pt-40 px-12 text-center font-mono">Project not found</div>;
 
   const images = project.images || [];
+  const process = project.process || [];
 
   return (
     <div className="w-full min-h-screen bg-white">
@@ -84,16 +87,40 @@ const ProjectDetail: React.FC = () => {
               </div>
             )}
 
-            {project.process && project.process.length > 0 && (
+            {process.length > 0 && (
               <div>
                 <h3 className="text-[10px] font-bold uppercase tracking-widest text-neutral-400 mb-4">Process</h3>
-                <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                  {project.process.map((step, idx) => (
-                    <div key={idx} className="border border-neutral-200 p-4">
-                      <span className="text-[10px] font-mono text-neutral-400">{step.step}</span>
-                      <p className="text-sm font-medium mt-1">{step.description}</p>
-                    </div>
+                <div className="flex gap-1 mb-6 border-b border-neutral-200">
+                  {process.map((step, idx) => (
+                    <button
+                      key={idx}
+                      onClick={() => setActiveStep(idx)}
+                      className={`px-4 py-3 text-[11px] font-bold uppercase tracking-wider transition-colors relative ${
+                        activeStep === idx ? 'text-neutral-900' : 'text-neutral-400 hover:text-neutral-600'
+                      }`}
+                    >
+                      <span className="font-mono mr-1">{step.step}</span> {step.title}
+                      {activeStep === idx && (
+                        <span className="absolute bottom-0 left-0 w-full h-[2px] bg-neutral-900" />
+                      )}
+                    </button>
                   ))}
+                </div>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  {process[activeStep]?.image && (
+                    <div className="aspect-[16/10] bg-neutral-100 overflow-hidden">
+                      <img 
+                        src={process[activeStep].image} 
+                        alt={process[activeStep].title} 
+                        className="w-full h-full object-cover"
+                      />
+                    </div>
+                  )}
+                  <div className="flex flex-col justify-center">
+                    <span className="text-[10px] font-mono text-neutral-400 mb-2">Step {process[activeStep]?.step}</span>
+                    <h4 className="text-xl font-bold mb-3">{process[activeStep]?.title}</h4>
+                    <p className="text-sm text-neutral-600 leading-relaxed">{process[activeStep]?.description}</p>
+                  </div>
                 </div>
               </div>
             )}

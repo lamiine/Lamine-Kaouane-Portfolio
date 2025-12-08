@@ -30,10 +30,10 @@ export const PROJECTS: Project[] = [
     challenge: 'Lumina Capital required a redesign of their core execution algorithms dashboard. The existing solution suffered from latency issues and poor information hierarchy, causing trade errors.',
     solution: 'We implemented a strict data-grid system using monospaced typography for maximum legibility. A new dark mode palette was engineered to reduce eye strain during 12-hour trading shifts. The frontend was rebuilt with WebGL for real-time plotting.',
     process: [
-      { step: '01', description: 'Trader Interviews & Shadowing' },
-      { step: '02', description: 'Information Architecture & Wireframing' },
-      { step: '03', description: 'High-Fidelity Dark Mode UI' },
-      { step: '04', description: 'React Component Integration' }
+      { step: '01', title: 'Research', description: 'Conducted trader interviews and shadowing sessions to understand workflow pain points and data visualization needs.', image: 'https://picsum.photos/800/500?random=201' },
+      { step: '02', title: 'Architecture', description: 'Developed information architecture and wireframes focusing on data hierarchy and quick-access trading actions.', image: 'https://picsum.photos/800/500?random=202' },
+      { step: '03', title: 'Design', description: 'Created high-fidelity dark mode UI optimized for 12-hour trading sessions with reduced eye strain.', image: 'https://picsum.photos/800/500?random=203' },
+      { step: '04', title: 'Development', description: 'Built React component library with WebGL integration for real-time data plotting and WebSocket feeds.', image: 'https://picsum.photos/800/500?random=204' }
     ]
   },
   {
@@ -63,10 +63,10 @@ export const PROJECTS: Project[] = [
     challenge: 'Aesop needed a digital archive to showcase discontinued collections without cluttering their main store. The goal was purely brand storytelling and archival preservation.',
     solution: 'We built a standalone headless site that emphasizes texture and narrative. Large typography and slow-scrolling interactions mimic the physical pace of their retail stores.',
     process: [
-      { step: '01', description: 'Brand Asset Audit' },
-      { step: '02', description: 'UX Prototyping' },
-      { step: '03', description: 'Headless CMS Setup' },
-      { step: '04', description: 'Animation Tuning' }
+      { step: '01', title: 'Audit', description: 'Comprehensive brand asset audit to catalog discontinued collections and identify storytelling opportunities.', image: 'https://picsum.photos/800/500?random=205' },
+      { step: '02', title: 'Prototype', description: 'UX prototyping with focus on texture and narrative-driven scroll interactions.', image: 'https://picsum.photos/800/500?random=206' },
+      { step: '03', title: 'Build', description: 'Headless CMS setup with Shopify Storefront API for seamless content management.', image: 'https://picsum.photos/800/500?random=207' },
+      { step: '04', title: 'Polish', description: 'Animation tuning to match the physical pace of Aesop retail stores.', image: 'https://picsum.photos/800/500?random=208' }
     ]
   },
   {
@@ -94,9 +94,9 @@ export const PROJECTS: Project[] = [
     challenge: 'Demonstrating the capabilities of a new variable font family in a way that feels organic and playful, rather than purely technical.',
     solution: 'An interactive playground where user input directly deforms the typography. We used a physics engine to give the letters weight and collision properties.',
     process: [
-      { step: '01', description: 'Font Analysis' },
-      { step: '02', description: 'Canvas Physics Engine' },
-      { step: '03', description: 'Interaction Design' }
+      { step: '01', title: 'Analysis', description: 'Deep font analysis to understand variable font capabilities and axis ranges.', image: 'https://picsum.photos/800/500?random=209' },
+      { step: '02', title: 'Engine', description: 'Built custom canvas physics engine giving letters weight and collision properties.', image: 'https://picsum.photos/800/500?random=210' },
+      { step: '03', title: 'Interaction', description: 'Designed playful interaction patterns where user input deforms typography in real-time.', image: 'https://picsum.photos/800/500?random=211' }
     ]
   },
   {
@@ -121,9 +121,9 @@ export const PROJECTS: Project[] = [
     challenge: 'Scaling a UI across 12 different products with a fragmented team of 40 developers.',
     solution: 'A centralized token-based design system. We automated the handoff process from Figma to React, reducing UI bugs by 60%.',
     process: [
-      { step: '01', description: 'UI Inventory' },
-      { step: '02', description: 'Token Definition' },
-      { step: '03', description: 'Component Library Build' }
+      { step: '01', title: 'Inventory', description: 'Complete UI inventory across 12 products to identify patterns and inconsistencies.', image: 'https://picsum.photos/800/500?random=212' },
+      { step: '02', title: 'Tokens', description: 'Token definition system for colors, spacing, typography ensuring cross-product consistency.', image: 'https://picsum.photos/800/500?random=213' },
+      { step: '03', title: 'Library', description: 'Built centralized React component library with automated Figma-to-code handoff.', image: 'https://picsum.photos/800/500?random=214' }
     ]
   }
 ];

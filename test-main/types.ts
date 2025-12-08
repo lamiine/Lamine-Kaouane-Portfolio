@@ -20,7 +20,7 @@ export interface Project {
   challenge?: string;
   solution?: string;
   metrics?: { label: string; value: string }[]; // Key Performance Indicators
-  process?: { step: string; description: string }[];
+  process?: { step: string; title: string; description: string; image?: string }[];
 }
 
 export interface Service {
