@@ -127,40 +127,6 @@ const ProjectDetail: React.FC = () => {
           </div>
 
           <div className="lg:col-span-4 space-y-8">
-            {project.services && project.services.length > 0 && (
-              <div>
-                <h3 className="text-[10px] font-bold uppercase tracking-widest text-neutral-400 mb-3">Services</h3>
-                <div className="flex flex-wrap gap-2">
-                  {project.services.map((s, i) => (
-                    <span key={i} className="px-2 py-1 bg-neutral-100 text-[11px] font-medium">{s}</span>
-                  ))}
-                </div>
-              </div>
-            )}
-
-            {project.technologies && project.technologies.length > 0 && (
-              <div>
-                <h3 className="text-[10px] font-bold uppercase tracking-widest text-neutral-400 mb-3">Tools</h3>
-                <div className="flex flex-wrap gap-2">
-                  {project.technologies.map((t, i) => (
-                    <span key={i} className="px-2 py-1 border border-neutral-200 text-[11px] font-mono">{t}</span>
-                  ))}
-                </div>
-              </div>
-            )}
-
-            {project.methodologies && project.methodologies.length > 0 && (
-              <div>
-                <h3 className="text-[10px] font-bold uppercase tracking-widest text-neutral-400 mb-3">Approach</h3>
-                <div className="flex flex-wrap gap-2">
-                  {project.methodologies.map((m, i) => (
-                    <span key={i} className="px-2 py-1 bg-neutral-900 text-white text-[11px] font-bold uppercase">{m}</span>
-                  ))}
-                </div>
-              </div>
-            )}
-
-
             {project.link && (
               <a href={project.link} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-[10px] font-bold uppercase tracking-widest hover:gap-4 transition-all">
                 View Live <ArrowRight size={12} />
