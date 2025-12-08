@@ -46,30 +46,6 @@ const ProjectDetail: React.FC = () => {
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
           <div className="lg:col-span-8 space-y-12">
-            {images.length > 0 && (
-              <div className="relative aspect-[16/10] bg-neutral-100 overflow-hidden group">
-                <div 
-                  className="flex transition-transform duration-500 h-full"
-                  style={{ transform: `translateX(-${currentImage * 100}%)` }}
-                >
-                  {images.map((img, idx) => (
-                    <img key={idx} src={img} alt={`${project.title} ${idx + 1}`} className="min-w-full h-full object-cover" />
-                  ))}
-                </div>
-                {images.length > 1 && (
-                  <>
-                    <button onClick={() => setCurrentImage((currentImage - 1 + images.length) % images.length)} className="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 bg-white/90 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-                      <ArrowLeft size={14} />
-                    </button>
-                    <button onClick={() => setCurrentImage((currentImage + 1) % images.length)} className="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 bg-white/90 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-                      <ArrowRight size={14} />
-                    </button>
-                    <div className="absolute bottom-3 left-3 bg-white px-2 py-1 text-[10px] font-mono">{currentImage + 1} / {images.length}</div>
-                  </>
-                )}
-              </div>
-            )}
-
             {(project.challenge || project.solution) && (
               <div className="space-y-8">
                 {project.challenge && (
@@ -135,19 +111,47 @@ const ProjectDetail: React.FC = () => {
                     </div>
                   </div>
                 ) : (
-                  <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
-                    {process.filter(step => step.image).map((step, idx) => (
-                      <div 
-                        key={idx} 
-                        className="aspect-[16/10] bg-neutral-100 overflow-hidden"
-                      >
-                        <img 
-                          src={step.image} 
-                          alt={step.title} 
-                          className="w-full h-full object-cover"
-                        />
+                  <div>
+                    {images.length > 0 && (
+                      <div className="relative aspect-[16/10] bg-neutral-100 overflow-hidden group mb-6">
+                        <div 
+                          className="flex transition-transform duration-500 h-full"
+                          style={{ transform: `translateX(-${currentImage * 100}%)` }}
+                        >
+                          {images.map((img, idx) => (
+                            <img key={idx} src={img} alt={`${project.title} ${idx + 1}`} className="min-w-full h-full object-cover" />
+                          ))}
+                        </div>
+                        {images.length > 1 && (
+                          <>
+                            <button onClick={() => setCurrentImage((currentImage - 1 + images.length) % images.length)} className="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 bg-white/90 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                              <ArrowLeft size={14} />
+                            </button>
+                            <button onClick={() => setCurrentImage((currentImage + 1) % images.length)} className="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 bg-white/90 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                              <ArrowRight size={14} />
+                            </button>
+                            <div className="absolute bottom-3 left-3 bg-white px-2 py-1 text-[10px] font-mono">{currentImage + 1} / {images.length}</div>
+                          </>
+                        )}
                       </div>
-                    ))}
+                    )}
+                    <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+                      {images.map((img, idx) => (
+                        <div 
+                          key={idx}
+                          onClick={() => setCurrentImage(idx)}
+                          className={`aspect-[16/10] bg-neutral-100 overflow-hidden cursor-pointer transition-all ${
+                            currentImage === idx ? 'ring-2 ring-neutral-900' : 'hover:opacity-80'
+                          }`}
+                        >
+                          <img 
+                            src={img} 
+                            alt={`${project.title} ${idx + 1}`} 
+                            className="w-full h-full object-cover"
+                          />
+                        </div>
+                      ))}
+                    </div>
                   </div>
                 )}
               </div>
