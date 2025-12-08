@@ -92,7 +92,7 @@ const Contact: React.FC<FooterProps> = ({ simple }) => {
         <div className="flex flex-col md:flex-row justify-between items-start md:items-center pt-8 border-t border-white/10 gap-6">
           <div className="flex flex-col gap-2">
             <span className="text-xl font-bold tracking-tight">Lamine Kaouane</span>
-            <span className="text-sm text-neutral-500">Designer & Developer</span>
+            <span className="text-sm text-neutral-500">Helping companies, business owners, and marketers design brands</span>
           </div>
           <span className="text-[10px] uppercase tracking-widest text-neutral-500">© 2024 All Rights Reserved</span>
         </div>
