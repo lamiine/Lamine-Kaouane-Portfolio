@@ -12,12 +12,12 @@ const Hero: React.FC = () => {
         
         <div className="grid grid-cols-1 md:grid-cols-12 gap-4 w-full border-t border-neutral-900 pt-6">
           <div className="col-span-1 md:col-span-4">
-            <p className="text-xs md:text-sm font-medium uppercase tracking-wide text-neutral-500">
+            <p className="text-base md:text-lg font-light leading-snug text-neutral-600 max-w-lg">
               Based in Algiers, Design Worldwide
             </p>
           </div>
           <div className="col-span-1 md:col-span-8">
-            <p className="text-base md:text-lg font-light leading-snug text-neutral-800 max-w-lg">
+            <p className="text-base md:text-lg font-light leading-snug text-neutral-600 max-w-lg">
               Helping companies, business owners, and marketers design brands.
             </p>
           </div>
