@@ -133,8 +133,8 @@ export const SERVICES: Service[] = [
     id: 'visual-identity',
     title: 'Visual Identity',
     shortDescription: 'Complete visual identity systems for distinctive brands.',
-    fullDescription: 'Developing cohesive brand identities from the ground up. I craft logos, define color palettes, select typography, and create comprehensive brand guidelines that ensure consistency across all touchpoints.',
-    features: ['Logo Design', 'Color Palettes', 'Typography Systems', 'Brand Guidelines']
+    fullDescription: 'Developing cohesive brand identities from the ground up. I craft logos, define color palettes, select typography, and create comprehensive brand guidelines that ensure consistency across all touchpoints. Deliverables are tailored to each product and its specific needs.',
+    features: ['Logo Design', 'Color Palettes', 'Typography Systems', 'Brand Guidelines', 'Iconography', 'Patterns', 'Packaging', 'Catalogs']
   },
   {
     id: 'graphic-design',
