@@ -7,7 +7,6 @@ import ServiceDetail from './pages/ServiceDetail';
 import Portfolio from './pages/Portfolio';
 import ProjectDetail from './pages/ProjectDetail';
 import About from './pages/About';
-import Pricing from './pages/Pricing';
 import Contact from './pages/Contact';
 
 const ScrollToTop: React.FC = () => {
@@ -32,7 +31,6 @@ const App: React.FC = () => {
           <Route path="portfolio" element={<Portfolio />} />
           <Route path="portfolio/:slug" element={<ProjectDetail />} />
           <Route path="about" element={<About />} />
-          <Route path="pricing" element={<Pricing />} />
           <Route path="contact" element={<Contact />} />
         </Route>
       </Routes>
