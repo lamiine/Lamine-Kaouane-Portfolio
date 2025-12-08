@@ -141,7 +141,7 @@ export const SERVICES: Service[] = [
     title: 'Graphic Design',
     shortDescription: 'Print and digital assets that communicate with clarity.',
     fullDescription: 'Creating impactful visual materials for both print and digital media. From business cards and brochures to social media graphics and presentations, I design assets that reinforce your brand message.',
-    features: ['Print Design', 'Marketing Collateral', 'Social Media Graphics', 'Presentations']
+    features: ['Print Design', 'Marketing Collateral', 'Social Media Graphics', 'Presentations', 'Brochures', 'Flyers', 'Posters', 'Banners', 'Business Cards', 'Invitations', 'Menus', 'Annual Reports', 'Infographics', 'Email Templates', 'Newsletter Design']
   },
   {
     id: 'brand-strategy',
