@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    /* Darker grey background for contrast */
+    background-color: #f0f0f0; 
+  }
+  
+  /* Selection color */
+  ::selection {
+    background-color: #171717; /* neutral-900 */
+    color: #ffffff;
+  }
+}
+
+@layer utilities {
+  /* 
+     Layout Container:
+     - Controls internal padding of the "white card"
+     - Reduced from previous step to tighten the view
+  */
+  .layout-container {
+    @apply px-6 md:px-12 lg:px-16; 
+  }
+
+  /* Hide scrollbar utilities */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
