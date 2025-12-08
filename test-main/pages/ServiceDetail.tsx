@@ -28,7 +28,7 @@ const ServiceDetail: React.FC = () => {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
         <div>
           <h3 className="text-sm font-bold uppercase tracking-widest mb-1">Deliverables</h3>
-          <p className="text-xs text-neutral-400 mb-3">*depending on the product/package you take</p>
+          <p className="text-xs text-neutral-400 mb-3">*to be defined</p>
           <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
             {service.features.map(feature => (
               <li key={feature} className="flex items-center gap-2 text-neutral-600 border-b border-neutral-100 pb-2 text-sm">
