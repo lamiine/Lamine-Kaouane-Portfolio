@@ -11,6 +11,7 @@ const ProjectDetail: React.FC = () => {
   const projectIndex = PROJECTS.findIndex(p => p.slug === slug);
   const project = PROJECTS[projectIndex];
   const nextProject = PROJECTS[(projectIndex + 1) % PROJECTS.length];
+  const nextProject2 = PROJECTS[(projectIndex + 2) % PROJECTS.length];
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -147,20 +148,34 @@ const ProjectDetail: React.FC = () => {
         </div>
       </div>
 
-      <Link 
-        to={`/portfolio/${nextProject.slug}`}
-        className="block w-full bg-neutral-900 text-white py-8 px-6 group hover:bg-black transition-colors"
-      >
-        <div className="flex items-center gap-6 max-w-4xl mx-auto">
-          <div className="w-24 h-16 bg-neutral-800 overflow-hidden flex-shrink-0">
-            <img src={nextProject.image} alt={nextProject.title} className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" />
-          </div>
-          <div className="text-left">
-            <span className="text-[10px] font-mono uppercase tracking-widest text-neutral-500 block mb-1">Next</span>
-            <h2 className="text-xl md:text-2xl font-bold tracking-tighter">{nextProject.title.toUpperCase()}</h2>
-          </div>
+      <div className="bg-neutral-900 py-8 px-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-4xl mx-auto">
+          <Link 
+            to={`/portfolio/${nextProject.slug}`}
+            className="flex items-center gap-4 p-4 bg-neutral-800 hover:bg-neutral-700 transition-colors group"
+          >
+            <div className="w-20 h-14 bg-neutral-700 overflow-hidden flex-shrink-0">
+              <img src={nextProject.image} alt={nextProject.title} className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" />
+            </div>
+            <div className="text-left">
+              <span className="text-[10px] font-mono uppercase tracking-widest text-neutral-500 block mb-1">Next</span>
+              <h2 className="text-base md:text-lg font-bold tracking-tighter text-white">{nextProject.title.toUpperCase()}</h2>
+            </div>
+          </Link>
+          <Link 
+            to={`/portfolio/${nextProject2.slug}`}
+            className="flex items-center gap-4 p-4 bg-neutral-800 hover:bg-neutral-700 transition-colors group"
+          >
+            <div className="w-20 h-14 bg-neutral-700 overflow-hidden flex-shrink-0">
+              <img src={nextProject2.image} alt={nextProject2.title} className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" />
+            </div>
+            <div className="text-left">
+              <span className="text-[10px] font-mono uppercase tracking-widest text-neutral-500 block mb-1">Up Next</span>
+              <h2 className="text-base md:text-lg font-bold tracking-tighter text-white">{nextProject2.title.toUpperCase()}</h2>
+            </div>
+          </Link>
         </div>
-      </Link>
+      </div>
     </div>
   );
 };
