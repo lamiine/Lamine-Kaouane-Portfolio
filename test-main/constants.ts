@@ -130,8 +130,8 @@ export const PROJECTS: Project[] = [
 
 export const SERVICES: Service[] = [
   {
-    id: 'brand-identity',
-    title: 'Brand Identity',
+    id: 'visual-identity',
+    title: 'Visual Identity',
     shortDescription: 'Complete visual identity systems for distinctive brands.',
     fullDescription: 'Developing cohesive brand identities from the ground up. I craft logos, define color palettes, select typography, and create comprehensive brand guidelines that ensure consistency across all touchpoints.',
     features: ['Logo Design', 'Color Palettes', 'Typography Systems', 'Brand Guidelines']
