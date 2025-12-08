@@ -57,7 +57,7 @@ const Portfolio: React.FC = () => {
   );
 
   return (
-    <div className="w-full pt-20 pb-20 px-6 md:px-12">
+    <div className="w-full pt-8 pb-20 px-6 md:px-12">
       <div className="flex items-end justify-between mb-4">
         <h1 className="text-[9vw] leading-[0.85] font-bold tracking-tighter text-neutral-900">PORTFOLIO</h1>
         <span className="text-[10px] font-mono text-neutral-400">{filteredProjects.length}</span>

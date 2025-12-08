@@ -3,7 +3,7 @@ import { SectionId } from '../types';
 
 const Hero: React.FC = () => {
   return (
-    <section id={SectionId.HERO} className="min-h-[70vh] w-full flex flex-col justify-end pb-12 px-6 md:px-12 pt-20">
+    <section id={SectionId.HERO} className="min-h-[60vh] w-full flex flex-col justify-end pb-12 px-6 md:px-12 pt-8">
       <div className="max-w-7xl animate-fade-in">
         <h1 className="text-[10vw] md:text-[9vw] leading-[0.85] font-bold tracking-tighter text-neutral-900 mb-8">
           Branding<br />

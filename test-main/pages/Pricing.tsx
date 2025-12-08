@@ -61,7 +61,7 @@ const Pricing: React.FC = () => {
   ];
 
   return (
-    <div className="w-full pt-20 pb-16 px-6 md:px-12">
+    <div className="w-full pt-8 pb-16 px-6 md:px-12">
       <div className="mb-16">
         <h1 className="text-5xl md:text-7xl font-bold tracking-tighter mb-6">PRICING</h1>
         <p className="text-lg text-neutral-600 max-w-2xl leading-relaxed">

@@ -3,7 +3,7 @@ import { EXPERTISE } from '../constants';
 
 const Expertise: React.FC = () => {
   return (
-    <div className="w-full pt-20 pb-16 px-6 md:px-12">
+    <div className="w-full pt-8 pb-16 px-6 md:px-12">
       <h1 className="text-[8vw] leading-[0.85] font-bold tracking-tighter text-neutral-900 mb-12">
         EXPERTISE
       </h1>

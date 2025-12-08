@@ -5,7 +5,7 @@ import { ArrowUpRight } from 'lucide-react';
 
 const Services: React.FC = () => {
   return (
-    <div className="w-full pt-16 pb-12 px-6 md:px-12">
+    <div className="w-full pt-8 pb-12 px-6 md:px-12">
       <div className="mb-8">
         <h1 className="text-[8vw] leading-[0.85] font-bold tracking-tighter text-neutral-900 mb-4">
           SERVICES

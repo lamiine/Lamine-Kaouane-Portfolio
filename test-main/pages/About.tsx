@@ -14,7 +14,7 @@ const About: React.FC = () => {
   ];
 
   return (
-    <div className="w-full pt-20 pb-16 px-6 md:px-12 min-h-screen flex flex-col">
+    <div className="w-full pt-8 pb-16 px-6 md:px-12 min-h-screen flex flex-col">
       {/* Header & Tabs */}
       <div className="mb-12 md:mb-16">
         <h1 className="text-5xl md:text-7xl font-bold tracking-tighter mb-10">

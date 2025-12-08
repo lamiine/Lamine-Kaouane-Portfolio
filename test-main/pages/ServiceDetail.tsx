@@ -12,7 +12,7 @@ const ServiceDetail: React.FC = () => {
   const relatedProjects = PROJECTS.slice(0, 2); 
 
   return (
-    <div className="w-full pt-16 pb-12 px-6 md:px-12">
+    <div className="w-full pt-8 pb-12 px-6 md:px-12">
       <Link to="/services" className="inline-flex items-center gap-2 text-sm font-medium text-neutral-500 hover:text-neutral-900 mb-4">
         <ArrowLeft size={16} /> Back to Services
       </Link>

@@ -72,7 +72,7 @@ const ContactPage: React.FC = () => {
 
   if (isSubmitted) {
     return (
-      <div className="w-full pt-20 pb-16 px-6 md:px-12 min-h-[60vh] flex items-center justify-center">
+      <div className="w-full pt-8 pb-16 px-6 md:px-12 min-h-[60vh] flex items-center justify-center">
         <div className="text-center max-w-md">
           <CheckCircle size={64} className="mx-auto mb-6 text-green-600" />
           <h2 className="text-3xl font-bold tracking-tight mb-4">Message Sent!</h2>
@@ -91,7 +91,7 @@ const ContactPage: React.FC = () => {
   }
 
   return (
-    <div className="w-full pt-20 pb-16 px-6 md:px-12">
+    <div className="w-full pt-8 pb-16 px-6 md:px-12">
       {fromPricing && (
         <div className="mb-8 p-4 bg-amber-50 border border-amber-200 rounded">
           <p className="text-amber-800 text-sm">
