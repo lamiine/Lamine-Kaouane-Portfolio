@@ -11,7 +11,7 @@ import Contact from './pages/Contact';
 
 const ScrollToTop: React.FC = () => {
   const { pathname } = useLocation();
-  
+
   React.useEffect(() => {
     window.scrollTo(0, 0);
   }, [pathname]);

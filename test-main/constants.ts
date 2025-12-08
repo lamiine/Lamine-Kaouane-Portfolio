@@ -13,7 +13,7 @@ export const PROJECTS: Project[] = [
     year: '2024',
     image: 'https://picsum.photos/1200/800?random=1',
     images: [
-      'https://picsum.photos/800/600?random=10', 
+      'https://picsum.photos/800/600?random=10',
       'https://picsum.photos/800/600?random=11',
       'https://picsum.photos/800/600?random=101'
     ],
@@ -46,7 +46,7 @@ export const PROJECTS: Project[] = [
     year: '2023',
     image: 'https://picsum.photos/1200/800?random=2',
     images: [
-      'https://picsum.photos/800/600?random=12', 
+      'https://picsum.photos/800/600?random=12',
       'https://picsum.photos/800/600?random=13',
       'https://picsum.photos/800/600?random=102'
     ],
@@ -79,7 +79,7 @@ export const PROJECTS: Project[] = [
     year: '2023',
     image: 'https://picsum.photos/1200/800?random=3',
     images: [
-      'https://picsum.photos/800/600?random=14', 
+      'https://picsum.photos/800/600?random=14',
       'https://picsum.photos/800/600?random=15'
     ],
     services: ['Creative Coding', 'Typography'],
