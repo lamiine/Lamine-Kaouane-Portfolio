@@ -34,13 +34,13 @@ const ProjectDetail: React.FC = () => {
 
       <div className="px-6 md:px-12 pt-12 pb-16">
         <div className="grid grid-cols-2 md:grid-cols-5 gap-4 text-[10px] uppercase tracking-widest mb-8">
+          {project.services && project.services.length > 0 && (
+            <div><span className="text-neutral-400">Related Service</span><br/><span className="font-bold text-neutral-900">{project.services[0]}</span></div>
+          )}
           <div><span className="text-neutral-400">Client</span><br/><span className="font-bold text-neutral-900">{project.client || 'N/A'}</span></div>
           <div><span className="text-neutral-400">Industry</span><br/><span className="font-bold text-neutral-900">{project.industry}</span></div>
           <div><span className="text-neutral-400">Category</span><br/><span className="font-bold text-neutral-900">{project.category}</span></div>
           <div><span className="text-neutral-400">Status</span><br/><span className="font-bold text-neutral-900">{project.status}</span></div>
-          {project.services && project.services.length > 0 && (
-            <div><span className="text-neutral-400">Related Service</span><br/><span className="font-bold text-neutral-900">{project.services[0]}</span></div>
-          )}
         </div>
 
         <h1 className="text-3xl md:text-5xl font-bold tracking-tighter text-neutral-900 leading-[0.9] mb-8">
