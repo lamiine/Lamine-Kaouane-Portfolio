@@ -47,7 +47,7 @@ const Header: React.FC = () => {
 
         {/* Right: Desktop Nav */}
         <nav className="hidden md:flex items-center gap-8 lg:gap-10">
-          {navItems.map((item) => (
+          {navItems.filter(item => item.path !== '/contact').map((item) => (
             <Link
               key={item.path}
               to={item.path}
@@ -61,6 +61,12 @@ const Header: React.FC = () => {
               }`} />
             </Link>
           ))}
+          <Link
+            to="/contact"
+            className="px-5 py-2 bg-neutral-900 text-white text-xs font-medium tracking-widest uppercase hover:bg-neutral-800 transition-colors"
+          >
+            Contact
+          </Link>
         </nav>
 
         {/* Mobile Menu Button */}
