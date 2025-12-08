@@ -102,7 +102,7 @@ const ContactPage: React.FC = () => {
       
       <div className="grid grid-cols-1 md:grid-cols-12 gap-12">
         
-        <div className="md:col-span-5">
+        <div className="md:col-span-7">
            <h1 className="text-5xl md:text-7xl font-bold tracking-tighter mb-8">
              {fromPricing ? 'GET A QUOTE' : 'CONTACT'}
            </h1>
@@ -112,33 +112,6 @@ const ContactPage: React.FC = () => {
                : "Whether you have a specific project in mind or just want to explore possibilities, I'm always open to a conversation."
              }
            </p>
-           
-           <div className="space-y-8">
-             <div>
-               <h3 className="text-xs font-bold uppercase tracking-widest mb-3">Email</h3>
-               <a href="mailto:lamine.kaou@gmail.com" className="text-xl md:text-2xl hover:text-neutral-600 transition-colors border-b border-neutral-200 pb-1 hover:border-neutral-900">
-                 lamine.kaou@gmail.com
-               </a>
-             </div>
-
-             <div>
-               <h3 className="text-xs font-bold uppercase tracking-widest mb-3">WhatsApp</h3>
-               <a href="https://wa.me/213770333726" className="text-xl md:text-2xl hover:text-neutral-600 transition-colors border-b border-neutral-200 pb-1 hover:border-neutral-900">
-                 +213 770 333 726
-               </a>
-             </div>
-
-             <div>
-               <h3 className="text-xs font-bold uppercase tracking-widest mb-3">LinkedIn</h3>
-               <a href="https://www.linkedin.com/in/lamiine/" target="_blank" rel="noreferrer" className="group flex items-center gap-3 text-xl md:text-2xl hover:text-neutral-600 transition-colors">
-                 @lamiine
-                 <ArrowUpRight size={18} className="opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all" />
-               </a>
-             </div>
-           </div>
-        </div>
-
-        <div className="md:col-span-6 md:col-start-7 pt-8 md:pt-12">
            <form onSubmit={handleSubmit} className="space-y-6 bg-neutral-50 p-8 border border-neutral-200">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div>
@@ -269,6 +242,40 @@ const ContactPage: React.FC = () => {
                 )}
               </button>
            </form>
+        </div>
+
+        <div className="md:col-span-4 md:col-start-9">
+          <div className="sticky top-24 space-y-8 p-6 bg-neutral-900 text-white">
+            <h3 className="text-lg font-bold tracking-tight mb-6">Get in Touch</h3>
+            
+            <div>
+              <p className="text-[10px] font-bold uppercase tracking-widest mb-2 text-neutral-400">Email</p>
+              <a href="mailto:lamine.kaou@gmail.com" className="text-base hover:text-neutral-300 transition-colors">
+                lamine.kaou@gmail.com
+              </a>
+            </div>
+
+            <div>
+              <p className="text-[10px] font-bold uppercase tracking-widest mb-2 text-neutral-400">WhatsApp</p>
+              <a href="https://wa.me/213770333726" className="text-base hover:text-neutral-300 transition-colors">
+                +213 770 333 726
+              </a>
+            </div>
+
+            <div>
+              <p className="text-[10px] font-bold uppercase tracking-widest mb-2 text-neutral-400">LinkedIn</p>
+              <a href="https://www.linkedin.com/in/lamiine/" target="_blank" rel="noreferrer" className="group flex items-center gap-2 text-base hover:text-neutral-300 transition-colors">
+                @lamiine
+                <ArrowUpRight size={14} className="opacity-0 group-hover:opacity-100 transition-opacity" />
+              </a>
+            </div>
+
+            <div className="pt-6 border-t border-white/10">
+              <p className="text-[10px] font-bold uppercase tracking-widest mb-2 text-neutral-400">Location</p>
+              <p className="text-base">Algiers, Algeria</p>
+              <p className="text-sm text-neutral-400 mt-1">Available Worldwide</p>
+            </div>
+          </div>
         </div>
 
       </div>
