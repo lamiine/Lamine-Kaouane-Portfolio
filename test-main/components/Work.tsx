@@ -13,7 +13,7 @@ const ProjectCard: React.FC<{ project: Project, index: number }> = ({ project, i
         <h3 className="text-2xl md:text-3xl font-semibold tracking-tight mb-2 group-hover:translate-x-2 transition-transform duration-500">
           {project.title}
         </h3>
-        <p className="text-xs text-neutral-500 uppercase tracking-wider mb-4">{project.category}</p>
+        <p className="text-xs text-neutral-500 uppercase tracking-wider mb-4">{project.industry}</p>
         <p className="text-neutral-600 text-sm leading-relaxed max-w-sm">
           {project.description}
         </p>
