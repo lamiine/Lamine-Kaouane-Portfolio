@@ -33,6 +33,16 @@ const ProjectDetail: React.FC = () => {
       </div>
 
       <div className="px-6 md:px-12 pt-12 pb-16">
+        <div className="grid grid-cols-2 md:grid-cols-5 gap-4 text-[10px] uppercase tracking-widest mb-8">
+          <div><span className="text-neutral-400">Client</span><br/><span className="font-bold text-neutral-900">{project.client || 'N/A'}</span></div>
+          <div><span className="text-neutral-400">Industry</span><br/><span className="font-bold text-neutral-900">{project.industry}</span></div>
+          <div><span className="text-neutral-400">Category</span><br/><span className="font-bold text-neutral-900">{project.category}</span></div>
+          <div><span className="text-neutral-400">Status</span><br/><span className="font-bold text-neutral-900">{project.status}</span></div>
+          {project.services && project.services.length > 0 && (
+            <div><span className="text-neutral-400">Services</span><br/><span className="font-bold text-neutral-900">{project.services.join(', ')}</span></div>
+          )}
+        </div>
+
         <h1 className="text-3xl md:text-5xl font-bold tracking-tighter text-neutral-900 leading-[0.9] mb-8">
           {project.title.toUpperCase()}
         </h1>
@@ -43,36 +53,6 @@ const ProjectDetail: React.FC = () => {
               <div>
                 <h3 className="text-[10px] font-bold uppercase tracking-widest text-neutral-400 mb-3">About</h3>
                 <p className="text-base md:text-lg text-neutral-700 leading-relaxed">{project.description}</p>
-              </div>
-            )}
-
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-              <div>
-                <h3 className="text-[10px] font-bold uppercase tracking-widest text-neutral-400 mb-2">Client</h3>
-                <p className="text-sm font-medium text-neutral-900">{project.client || 'N/A'}</p>
-              </div>
-              <div>
-                <h3 className="text-[10px] font-bold uppercase tracking-widest text-neutral-400 mb-2">Industry</h3>
-                <p className="text-sm font-medium text-neutral-900">{project.industry}</p>
-              </div>
-              <div>
-                <h3 className="text-[10px] font-bold uppercase tracking-widest text-neutral-400 mb-2">Category</h3>
-                <p className="text-sm font-medium text-neutral-900">{project.category}</p>
-              </div>
-              <div>
-                <h3 className="text-[10px] font-bold uppercase tracking-widest text-neutral-400 mb-2">Status</h3>
-                <p className="text-sm font-medium text-neutral-900">{project.status}</p>
-              </div>
-            </div>
-
-            {project.services && project.services.length > 0 && (
-              <div>
-                <h3 className="text-[10px] font-bold uppercase tracking-widest text-neutral-400 mb-3">Related Services</h3>
-                <div className="flex flex-wrap gap-2">
-                  {project.services.map((s, i) => (
-                    <span key={i} className="px-3 py-1 bg-neutral-100 text-sm font-medium">{s}</span>
-                  ))}
-                </div>
               </div>
             )}
 
