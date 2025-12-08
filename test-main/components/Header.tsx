@@ -25,6 +25,7 @@ const Header: React.FC = () => {
     { path: '/services', label: 'Services' },
     { path: '/portfolio', label: 'Work' },
     { path: '/about', label: 'About' },
+    { path: '/pricing', label: 'Pricing' },
     { path: '/contact', label: 'Contact' },
   ];
 

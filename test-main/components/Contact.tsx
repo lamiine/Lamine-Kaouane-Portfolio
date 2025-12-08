@@ -32,6 +32,7 @@ const Contact: React.FC<FooterProps> = ({ simple }) => {
               <Link to="/portfolio" className="text-sm text-neutral-400 hover:text-white transition-colors">Portfolio</Link>
               <Link to="/services" className="text-sm text-neutral-400 hover:text-white transition-colors">Services</Link>
               <Link to="/about" className="text-sm text-neutral-400 hover:text-white transition-colors">About</Link>
+              <Link to="/pricing" className="text-sm text-neutral-400 hover:text-white transition-colors">Pricing</Link>
               <Link to="/contact" className="text-sm text-neutral-400 hover:text-white transition-colors">Contact</Link>
             </div>
           </div>
