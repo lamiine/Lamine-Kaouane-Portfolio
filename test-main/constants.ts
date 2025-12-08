@@ -207,8 +207,7 @@ export const LANGUAGES: LanguageItem[] = [
 ];
 
 export const SOCIALS: SocialLink[] = [
-  { label: 'LinkedIn', href: 'https://linkedin.com' },
-  { label: 'GitHub', href: 'https://github.com' },
-  { label: 'Twitter / X', href: 'https://x.com' },
-  { label: 'Instagram', href: 'https://instagram.com' }
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/lamiine/' },
+  { label: 'WhatsApp', href: 'https://wa.me/213770333726' },
+  { label: 'Email', href: 'mailto:lamine.kaou@gmail.com' }
 ];

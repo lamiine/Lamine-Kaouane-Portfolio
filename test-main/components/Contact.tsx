@@ -15,10 +15,10 @@ const Contact: React.FC<FooterProps> = ({ simple }) => {
              LET'S<br/>TALK
            </h2>
            <a 
-             href="mailto:hello@alexmoreau.design" 
+             href="mailto:lamine.kaou@gmail.com" 
              className="text-xl md:text-2xl border-b border-white/30 pb-1 hover:border-white hover:pb-2 transition-all inline-block"
            >
-             hello@alexmoreau.design
+             lamine.kaou@gmail.com
            </a>
         </div>
       )}
@@ -38,9 +38,9 @@ const Contact: React.FC<FooterProps> = ({ simple }) => {
         ))}
         
         <div className="col-span-2 md:col-span-4 flex flex-col md:flex-row justify-between items-start md:items-end mt-12 text-[10px] uppercase tracking-widest text-neutral-600 gap-4">
-          <span>© 2024 Alex Moreau</span>
-          <span>Zurich, Switzerland</span>
-          <span>Local time: {new Date().toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Zurich' })}</span>
+          <span>© 2024 Lamine Kaouane</span>
+          <span>Algeria</span>
+          <span>Local time: {new Date().toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', timeZone: 'Africa/Algiers' })}</span>
         </div>
       </div>
     </footer>

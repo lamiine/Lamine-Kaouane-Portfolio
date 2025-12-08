@@ -41,7 +41,7 @@ const Header: React.FC = () => {
           to="/" 
           className="text-xs font-bold tracking-[0.2em] uppercase z-50 hover:opacity-60 transition-opacity"
         >
-          Alex Moreau
+          Lamine Kaouane
         </Link>
 
         {/* Right: Desktop Nav */}
@@ -99,7 +99,7 @@ const Header: React.FC = () => {
              isMenuOpen ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'
         }`}>
            <p className="text-xs font-bold uppercase tracking-widest text-neutral-400 mb-4">Get in touch</p>
-           <a href="mailto:hello@alexmoreau.design" className="text-lg text-neutral-900">hello@alexmoreau.design</a>
+           <a href="mailto:lamine.kaou@gmail.com" className="text-lg text-neutral-900">lamine.kaou@gmail.com</a>
         </div>
       </div>
     </>
