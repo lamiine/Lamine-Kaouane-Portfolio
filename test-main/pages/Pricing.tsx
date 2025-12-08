@@ -99,7 +99,7 @@ const Pricing: React.FC = () => {
             </ul>
             
             <Link 
-              to="/contact"
+              to="/contact?from=pricing"
               className={`flex items-center justify-center gap-2 py-4 text-xs font-bold uppercase tracking-widest transition-colors ${
                 tier.highlight 
                   ? 'bg-white text-neutral-900 hover:bg-neutral-100' 
@@ -225,7 +225,7 @@ const Pricing: React.FC = () => {
           Every project starts with a conversation. Let's talk about your goals and find the right solution for your budget.
         </p>
         <Link 
-          to="/contact"
+          to="/contact?from=pricing"
           className="inline-flex items-center gap-2 px-8 py-4 bg-neutral-900 text-white text-xs font-bold uppercase tracking-widest hover:bg-neutral-800 transition-colors"
         >
           Get a Quote
