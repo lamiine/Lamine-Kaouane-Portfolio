@@ -92,10 +92,10 @@ const Portfolio: React.FC = () => {
 
       <div className={`overflow-hidden transition-all duration-300 ${showFilters ? 'max-h-[400px] opacity-100 mb-8' : 'max-h-0 opacity-0'}`}>
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 py-4 border-b border-neutral-100">
-          <FilterBtn label="Year" options={years} selected={selectedYear} onSelect={setSelectedYear} />
-          <FilterBtn label="Industry" options={industries} selected={selectedIndustry} onSelect={setSelectedIndustry} />
-          <FilterBtn label="Status" options={statuses} selected={selectedStatus} onSelect={setSelectedStatus} />
           <FilterBtn label="Service" options={SERVICES.map(s => s.title)} selected={selectedService} onSelect={setSelectedService} />
+          <FilterBtn label="Industry" options={industries} selected={selectedIndustry} onSelect={setSelectedIndustry} />
+          <FilterBtn label="Year" options={years} selected={selectedYear} onSelect={setSelectedYear} />
+          <FilterBtn label="Status" options={statuses} selected={selectedStatus} onSelect={setSelectedStatus} />
         </div>
       </div>
 
