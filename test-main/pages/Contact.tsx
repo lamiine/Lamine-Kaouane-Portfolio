@@ -139,7 +139,7 @@ const ContactPage: React.FC = () => {
         </div>
 
         <div className="md:col-span-6 md:col-start-7 pt-8 md:pt-12">
-           <form onSubmit={handleSubmit} className="space-y-6">
+           <form onSubmit={handleSubmit} className="space-y-6 bg-neutral-50 p-8 border border-neutral-200">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div>
                   <label className="block text-[10px] font-bold uppercase tracking-widest mb-2 text-neutral-500">Name *</label>
@@ -149,7 +149,7 @@ const ContactPage: React.FC = () => {
                     value={formData.name}
                     onChange={handleChange}
                     required
-                    className="w-full border-b border-neutral-300 py-3 bg-transparent text-lg focus:border-neutral-900 focus:outline-none transition-colors placeholder:text-neutral-300" 
+                    className="w-full border border-neutral-200 px-4 py-3 bg-white text-lg focus:border-neutral-900 focus:outline-none transition-colors placeholder:text-neutral-400" 
                     placeholder="Your name" 
                   />
                 </div>
@@ -161,7 +161,7 @@ const ContactPage: React.FC = () => {
                     value={formData.email}
                     onChange={handleChange}
                     required
-                    className="w-full border-b border-neutral-300 py-3 bg-transparent text-lg focus:border-neutral-900 focus:outline-none transition-colors placeholder:text-neutral-300" 
+                    className="w-full border border-neutral-200 px-4 py-3 bg-white text-lg focus:border-neutral-900 focus:outline-none transition-colors placeholder:text-neutral-400" 
                     placeholder="your@email.com" 
                   />
                 </div>
@@ -174,7 +174,7 @@ const ContactPage: React.FC = () => {
                   name="phone"
                   value={formData.phone}
                   onChange={handleChange}
-                  className="w-full border-b border-neutral-300 py-3 bg-transparent text-lg focus:border-neutral-900 focus:outline-none transition-colors placeholder:text-neutral-300" 
+                  className="w-full border border-neutral-200 px-4 py-3 bg-white text-lg focus:border-neutral-900 focus:outline-none transition-colors placeholder:text-neutral-400" 
                   placeholder="+1 234 567 8900" 
                 />
               </div>
@@ -187,7 +187,7 @@ const ContactPage: React.FC = () => {
                     name="company"
                     value={formData.company}
                     onChange={handleChange}
-                    className="w-full border-b border-neutral-300 py-3 bg-transparent text-lg focus:border-neutral-900 focus:outline-none transition-colors placeholder:text-neutral-300" 
+                    className="w-full border border-neutral-200 px-4 py-3 bg-white text-lg focus:border-neutral-900 focus:outline-none transition-colors placeholder:text-neutral-400" 
                     placeholder="Company name" 
                   />
                 </div>
@@ -197,7 +197,7 @@ const ContactPage: React.FC = () => {
                     name="companySize"
                     value={formData.companySize}
                     onChange={handleChange}
-                    className="w-full border-b border-neutral-300 py-3 bg-transparent text-lg focus:border-neutral-900 focus:outline-none transition-colors text-neutral-900"
+                    className="w-full border border-neutral-200 px-4 py-3 bg-white text-lg focus:border-neutral-900 focus:outline-none transition-colors text-neutral-900"
                   >
                     <option value="">Select size</option>
                     {companySizes.map(size => (
@@ -214,7 +214,7 @@ const ContactPage: React.FC = () => {
                     name="service"
                     value={formData.service}
                     onChange={handleChange}
-                    className="w-full border-b border-neutral-300 py-3 bg-transparent text-lg focus:border-neutral-900 focus:outline-none transition-colors text-neutral-900"
+                    className="w-full border border-neutral-200 px-4 py-3 bg-white text-lg focus:border-neutral-900 focus:outline-none transition-colors text-neutral-900"
                   >
                     <option value="">Select service</option>
                     {SERVICES.map(service => (
@@ -228,7 +228,7 @@ const ContactPage: React.FC = () => {
                     name="budget"
                     value={formData.budget}
                     onChange={handleChange}
-                    className="w-full border-b border-neutral-300 py-3 bg-transparent text-lg focus:border-neutral-900 focus:outline-none transition-colors text-neutral-900"
+                    className="w-full border border-neutral-200 px-4 py-3 bg-white text-lg focus:border-neutral-900 focus:outline-none transition-colors text-neutral-900"
                   >
                     <option value="">Select budget</option>
                     {budgetRanges.map(range => (
@@ -246,7 +246,7 @@ const ContactPage: React.FC = () => {
                   value={formData.message}
                   onChange={handleChange}
                   required
-                  className="w-full border-b border-neutral-300 py-3 bg-transparent text-lg focus:border-neutral-900 focus:outline-none transition-colors placeholder:text-neutral-300 resize-none" 
+                  className="w-full border border-neutral-200 px-4 py-3 bg-white text-lg focus:border-neutral-900 focus:outline-none transition-colors placeholder:text-neutral-400 resize-none" 
                   placeholder="Tell me about your project, goals, and timeline..." 
                 />
               </div>
