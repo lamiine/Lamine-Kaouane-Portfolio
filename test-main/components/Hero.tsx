@@ -17,7 +17,7 @@ const Hero: React.FC = () => {
             </p>
           </div>
           <div className="col-span-1 md:col-span-8">
-            <p className="text-base md:text-lg font-light leading-snug text-neutral-800 max-w-lg">
+            <p className="text-base md:text-lg font-light leading-snug text-neutral-400 max-w-lg">
               Helping companies, business owners, and marketers design brands.
             </p>
           </div>
