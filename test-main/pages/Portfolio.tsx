@@ -1,14 +1,13 @@
 import React, { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { PROJECTS, SERVICES } from '../constants';
-import { X, SlidersHorizontal, Search } from 'lucide-react';
+import { X } from 'lucide-react';
 
 const Portfolio: React.FC = () => {
   const [selectedYear, setSelectedYear] = useState<string | null>(null);
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
   const [selectedIndustry, setSelectedIndustry] = useState<string | null>(null);
   const [selectedService, setSelectedService] = useState<string | null>(null);
-  const [searchQuery, setSearchQuery] = useState('');
   const [showFilters, setShowFilters] = useState(false);
 
   const years = useMemo(() => Array.from(new Set(PROJECTS.map(p => p.year))).filter(Boolean).sort((a, b) => Number(b) - Number(a)), []);
@@ -17,27 +16,22 @@ const Portfolio: React.FC = () => {
 
   const filteredProjects = useMemo(() => {
     return PROJECTS.filter(project => {
-      if (searchQuery) {
-        const q = searchQuery.toLowerCase();
-        if (!project.title.toLowerCase().includes(q) && !project.description.toLowerCase().includes(q)) return false;
-      }
       if (selectedYear && project.year !== selectedYear) return false;
       if (selectedCategory && project.category !== selectedCategory) return false;
       if (selectedIndustry && project.industry !== selectedIndustry) return false;
       if (selectedService && !project.services?.includes(selectedService)) return false;
       return true;
     });
-  }, [selectedYear, selectedCategory, selectedIndustry, selectedService, searchQuery]);
+  }, [selectedYear, selectedCategory, selectedIndustry, selectedService]);
 
   const clearFilters = () => {
     setSelectedYear(null);
     setSelectedCategory(null);
     setSelectedIndustry(null);
     setSelectedService(null);
-    setSearchQuery('');
   };
 
-  const hasActiveFilters = selectedYear || selectedCategory || selectedIndustry || selectedService || searchQuery;
+  const hasActiveFilters = selectedYear || selectedCategory || selectedIndustry || selectedService;
 
   const FilterBtn = ({ label, options, selected, onSelect }: { label: string; options: string[]; selected: string | null; onSelect: (v: string | null) => void }) => (
     <div className="flex flex-col gap-2">
@@ -63,27 +57,16 @@ const Portfolio: React.FC = () => {
         <span className="text-[10px] font-mono text-neutral-400">{filteredProjects.length}</span>
       </div>
       
-      <div className="border-y border-neutral-200 py-2 mb-3 flex items-center justify-end gap-3">
-        <div className="relative w-40">
-          <input 
-            type="text" 
-            placeholder="Search..." 
-            value={searchQuery}
-            onChange={(e) => setSearchQuery(e.target.value)}
-            className="w-full bg-transparent border-b border-neutral-200 focus:border-neutral-400 pb-1 text-[11px] focus:outline-none placeholder:text-neutral-400 placeholder:uppercase placeholder:text-[9px] pr-4 transition-colors"
-          />
-          <Search size={10} className="absolute right-0 top-1/2 -translate-y-1/2 text-neutral-400 -mt-0.5" />
-        </div>
+      <div className="border-t border-neutral-200 py-2 mb-3 flex items-center justify-end gap-2">
         <button 
           onClick={() => setShowFilters(!showFilters)}
-          className={`flex items-center gap-1 text-[9px] font-bold uppercase tracking-widest transition-colors ${showFilters ? 'text-neutral-900' : 'text-neutral-500 hover:text-neutral-900'}`}
+          className={`text-[9px] font-medium uppercase tracking-widest transition-colors ${showFilters ? 'text-neutral-900' : 'text-neutral-400 hover:text-neutral-900'}`}
         >
-          <SlidersHorizontal size={9} />
           Filter
         </button>
         {hasActiveFilters && (
-          <button onClick={clearFilters} className="text-red-500 hover:text-red-700 transition-colors">
-            <X size={9} />
+          <button onClick={clearFilters} className="text-red-400 hover:text-red-600">
+            <X size={8} />
           </button>
         )}
       </div>
