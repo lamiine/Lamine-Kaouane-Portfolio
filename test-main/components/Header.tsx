@@ -52,7 +52,7 @@ const Header: React.FC = () => {
               key={item.path}
               to={item.path}
               className={`group relative text-xs font-medium tracking-widest uppercase transition-colors ${
-                isActive(item.path) ? 'text-neutral-900' : 'text-neutral-500 hover:text-neutral-900'
+                isActive(item.path) ? 'text-neutral-900' : 'text-neutral-900 hover:text-neutral-600'
               }`}
             >
               {item.label}
