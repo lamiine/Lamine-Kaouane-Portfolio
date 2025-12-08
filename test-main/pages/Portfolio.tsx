@@ -7,7 +7,6 @@ const Portfolio: React.FC = () => {
   const [selectedYear, setSelectedYear] = useState<string | null>(null);
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
   const [selectedIndustry, setSelectedIndustry] = useState<string | null>(null);
-  const [selectedStatus, setSelectedStatus] = useState<string | null>(null);
   const [selectedService, setSelectedService] = useState<string | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
   const [showFilters, setShowFilters] = useState(false);
@@ -15,7 +14,6 @@ const Portfolio: React.FC = () => {
   const years = useMemo(() => Array.from(new Set(PROJECTS.map(p => p.year))).filter(Boolean).sort((a, b) => Number(b) - Number(a)), []);
   const categories = useMemo(() => Array.from(new Set(PROJECTS.map(p => p.category))).filter(Boolean).sort(), []);
   const industries = useMemo(() => Array.from(new Set(PROJECTS.map(p => p.industry).filter(Boolean))).sort() as string[], []);
-  const statuses = ['Finished', 'Coming Soon'];
 
   const filteredProjects = useMemo(() => {
     return PROJECTS.filter(project => {
@@ -26,22 +24,20 @@ const Portfolio: React.FC = () => {
       if (selectedYear && project.year !== selectedYear) return false;
       if (selectedCategory && project.category !== selectedCategory) return false;
       if (selectedIndustry && project.industry !== selectedIndustry) return false;
-      if (selectedStatus && project.status !== selectedStatus) return false;
       if (selectedService && !project.services?.includes(selectedService)) return false;
       return true;
     });
-  }, [selectedYear, selectedCategory, selectedIndustry, selectedStatus, selectedService, searchQuery]);
+  }, [selectedYear, selectedCategory, selectedIndustry, selectedService, searchQuery]);
 
   const clearFilters = () => {
     setSelectedYear(null);
     setSelectedCategory(null);
     setSelectedIndustry(null);
-    setSelectedStatus(null);
     setSelectedService(null);
     setSearchQuery('');
   };
 
-  const hasActiveFilters = selectedYear || selectedCategory || selectedIndustry || selectedStatus || selectedService || searchQuery;
+  const hasActiveFilters = selectedYear || selectedCategory || selectedIndustry || selectedService || searchQuery;
 
   const FilterBtn = ({ label, options, selected, onSelect }: { label: string; options: string[]; selected: string | null; onSelect: (v: string | null) => void }) => (
     <div className="flex flex-col gap-2">
@@ -95,11 +91,10 @@ const Portfolio: React.FC = () => {
       </div>
 
       <div className={`overflow-hidden transition-all duration-300 ${showFilters ? 'max-h-[400px] opacity-100 mb-8' : 'max-h-0 opacity-0'}`}>
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4 py-4 border-b border-neutral-100">
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 py-4 border-b border-neutral-100">
           <FilterBtn label="Year" options={years} selected={selectedYear} onSelect={setSelectedYear} />
           <FilterBtn label="Category" options={categories} selected={selectedCategory} onSelect={setSelectedCategory} />
           <FilterBtn label="Industry" options={industries} selected={selectedIndustry} onSelect={setSelectedIndustry} />
-          <FilterBtn label="Status" options={statuses} selected={selectedStatus} onSelect={setSelectedStatus} />
           <FilterBtn label="Service" options={SERVICES.map(s => s.title)} selected={selectedService} onSelect={setSelectedService} />
         </div>
       </div>
