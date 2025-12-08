@@ -10,6 +10,7 @@ const ContactPage: React.FC = () => {
   const [formData, setFormData] = useState({
     name: '',
     email: '',
+    phone: '',
     company: '',
     companySize: '',
     service: '',
@@ -43,7 +44,7 @@ const ContactPage: React.FC = () => {
     await new Promise(resolve => setTimeout(resolve, 1500));
     
     const mailtoLink = `mailto:lamine.kaou@gmail.com?subject=Project Inquiry from ${formData.name}${formData.company ? ` - ${formData.company}` : ''}&body=${encodeURIComponent(
-      `Name: ${formData.name}\nEmail: ${formData.email}\nCompany: ${formData.company || 'N/A'}\nCompany Size: ${formData.companySize || 'N/A'}\nService: ${formData.service || 'N/A'}\nBudget: ${formData.budget || 'N/A'}\n\nMessage:\n${formData.message}`
+      `Name: ${formData.name}\nEmail: ${formData.email}\nPhone: ${formData.phone || 'N/A'}\nCompany: ${formData.company || 'N/A'}\nCompany Size: ${formData.companySize || 'N/A'}\nService: ${formData.service || 'N/A'}\nBudget: ${formData.budget || 'N/A'}\n\nMessage:\n${formData.message}`
     )}`;
     
     window.location.href = mailtoLink;
@@ -164,6 +165,18 @@ const ContactPage: React.FC = () => {
                     placeholder="your@email.com" 
                   />
                 </div>
+              </div>
+
+              <div>
+                <label className="block text-[10px] font-bold uppercase tracking-widest mb-2 text-neutral-500">Phone Number</label>
+                <input 
+                  type="tel" 
+                  name="phone"
+                  value={formData.phone}
+                  onChange={handleChange}
+                  className="w-full border-b border-neutral-300 py-3 bg-transparent text-lg focus:border-neutral-900 focus:outline-none transition-colors placeholder:text-neutral-300" 
+                  placeholder="+1 234 567 8900" 
+                />
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
