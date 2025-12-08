@@ -100,7 +100,14 @@ const ProjectDetail: React.FC = () => {
                     <div className="flex flex-col justify-center">
                       <span className="text-[10px] font-mono text-neutral-400 mb-2">Step {process[activeStep]?.step}</span>
                       <h4 className="text-xl font-bold mb-3">{process[activeStep]?.title}</h4>
-                      <p className="text-sm text-neutral-600 leading-relaxed">{process[activeStep]?.description}</p>
+                      <p className="text-sm text-neutral-600 leading-relaxed mb-4">{process[activeStep]?.description}</p>
+                      {process[activeStep]?.keywords && process[activeStep].keywords.length > 0 && (
+                        <div className="flex flex-wrap gap-2">
+                          {process[activeStep].keywords.map((keyword, i) => (
+                            <span key={i} className="px-2 py-1 bg-neutral-100 text-[10px] font-medium uppercase tracking-wide">{keyword}</span>
+                          ))}
+                        </div>
+                      )}
                     </div>
                   </div>
                 ) : (
