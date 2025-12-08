@@ -15,7 +15,7 @@ const Services: React.FC = () => {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8 border-t border-neutral-900 pt-8">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-8 border-t border-neutral-900 pt-8">
         {SERVICES.map((service, index) => (
           <Link 
             to={`/services/${service.id}`} 
