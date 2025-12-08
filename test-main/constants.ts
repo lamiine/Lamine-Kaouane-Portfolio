@@ -130,25 +130,11 @@ export const PROJECTS: Project[] = [
 
 export const SERVICES: Service[] = [
   {
-    id: 'operations-research',
-    title: 'Operations Research',
-    shortDescription: 'Optimization algorithms and decision support systems.',
-    fullDescription: 'Leveraging mathematical modeling to solve complex operational challenges. I design algorithms that optimize logistics, supply chain flows, and resource allocation for maximum efficiency.',
-    features: ['Linear Programming', 'Simulation', 'Network Optimization', 'Decision Support']
-  },
-  {
-    id: 'data-science',
-    title: 'Data Science',
-    shortDescription: 'Turning raw data into actionable strategic insights.',
-    fullDescription: 'From data cleaning to advanced visualization. I build pipelines that transform unstructured datasets into clear, KPI-driven dashboards using Python, SQL, and Power BI.',
-    features: ['Data Modeling', 'Predictive Analytics', 'KPI Development', 'Visualization']
-  },
-  {
     id: 'creative-branding',
     title: 'Creative Branding',
-    shortDescription: 'Visual identity and digital design for modern brands.',
-    fullDescription: 'Bridging the gap between analytical structure and visual aesthetics. I create coherent brand identities and digital experiences that communicate value clearly and effectively.',
-    features: ['Visual Identity', 'UI Design', 'Brand Strategy', 'Digital Assets']
+    shortDescription: 'Visual identity and graphic design for modern brands.',
+    fullDescription: 'Crafting distinctive brand identities that resonate with audiences. I create cohesive visual systems including logos, typography, color palettes, and brand guidelines that communicate your unique value and personality.',
+    features: ['Logo Design', 'Visual Identity', 'Brand Strategy', 'Typography', 'Color Systems', 'Brand Guidelines']
   }
 ];
 
