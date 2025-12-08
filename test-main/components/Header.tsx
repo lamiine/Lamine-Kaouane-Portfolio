@@ -6,12 +6,10 @@ const Header: React.FC = () => {
   const location = useLocation();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-  // Close menu when route changes
   useEffect(() => {
     setIsMenuOpen(false);
   }, [location]);
 
-  // Prevent scrolling when menu is open
   useEffect(() => {
     if (isMenuOpen) {
       document.body.style.overflow = 'hidden';
@@ -36,7 +34,6 @@ const Header: React.FC = () => {
   return (
     <>
       <header className="sticky top-0 left-0 w-full z-50 bg-white/95 backdrop-blur-sm text-neutral-900 px-6 py-4 md:px-12 md:py-5 flex justify-between items-center border-b border-neutral-100/0 transition-colors duration-300">
-        {/* Left: Logo / Name */}
         <Link 
           to="/" 
           className="text-xs font-bold tracking-[0.2em] uppercase z-50 hover:opacity-60 transition-opacity"
@@ -44,7 +41,6 @@ const Header: React.FC = () => {
           Lamine Kaouane
         </Link>
 
-        {/* Right: Desktop Nav */}
         <nav className="hidden md:flex items-center gap-8 lg:gap-10">
           {navItems.filter(item => item.path !== '/contact').map((item) => (
             <Link
@@ -68,7 +64,6 @@ const Header: React.FC = () => {
           </Link>
         </nav>
 
-        {/* Mobile Menu Button */}
         <button 
           className="md:hidden z-50 w-8 h-8 flex items-center justify-center hover:bg-neutral-100 rounded-full transition-colors"
           onClick={() => setIsMenuOpen(!isMenuOpen)}
@@ -78,7 +73,6 @@ const Header: React.FC = () => {
         </button>
       </header>
 
-      {/* Mobile Menu Overlay */}
       <div 
         className={`fixed inset-0 bg-white z-40 flex flex-col justify-center px-6 transition-all duration-500 ease-[cubic-bezier(0.76,0,0.24,1)] ${
           isMenuOpen ? 'opacity-100 visible translate-y-0' : 'opacity-0 invisible -translate-y-4'
