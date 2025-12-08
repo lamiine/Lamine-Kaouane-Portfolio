@@ -156,6 +156,13 @@ export const SERVICES: Service[] = [
     shortDescription: 'Strategic positioning and visual direction for your brand.',
     fullDescription: 'Defining your brand\'s unique positioning, voice, and visual direction. I help you understand your audience and craft a strategy that differentiates you in the market while staying true to your core values.',
     features: ['Brand Positioning', 'Visual Direction', 'Audience Research', 'Competitive Analysis']
+  },
+  {
+    id: 'ai-image-prompting',
+    title: 'AI Image Prompting',
+    shortDescription: 'Custom AI-generated visuals through expert prompt engineering.',
+    fullDescription: 'Leveraging cutting-edge AI tools to create unique, high-quality visuals for your brand. I craft precise prompts to generate images that match your vision, from product concepts to marketing materials and social media content.',
+    features: ['AI Image Generation', 'Prompt Engineering', 'Concept Visualization', 'Product Mockups', 'Social Media Visuals', 'Marketing Imagery', 'Brand Asset Creation', 'Style Consistency', 'Batch Generation', 'Image Refinement']
   }
 ];
 

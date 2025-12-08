@@ -41,8 +41,9 @@ const Contact: React.FC<FooterProps> = ({ simple }) => {
             <div className="flex flex-col gap-3">
               <span className="text-sm text-neutral-400">Visual Identity</span>
               <span className="text-sm text-neutral-400">Packaging</span>
-              <span className="text-sm text-neutral-400">UI/UX Design</span>
-              <span className="text-sm text-neutral-400">Web Development</span>
+              <span className="text-sm text-neutral-400">Graphic Design</span>
+              <span className="text-sm text-neutral-400">Brand Strategy</span>
+              <span className="text-sm text-neutral-400">AI Image Prompting</span>
             </div>
           </div>
 
