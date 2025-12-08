@@ -1,5 +1,4 @@
 import React from 'react';
-import { SOCIALS } from '../constants';
 import { ArrowUpRight } from 'lucide-react';
 
 const ContactPage: React.FC = () => {
@@ -18,21 +17,24 @@ const ContactPage: React.FC = () => {
            <div className="space-y-8">
              <div>
                <h3 className="text-xs font-bold uppercase tracking-widest mb-3">Email</h3>
-               <a href="mailto:hello@alexmoreau.design" className="text-xl md:text-2xl hover:text-neutral-600 transition-colors border-b border-neutral-200 pb-1 hover:border-neutral-900">
-                 hello@alexmoreau.design
+               <a href="mailto:lamine.kaou@gmail.com" className="text-xl md:text-2xl hover:text-neutral-600 transition-colors border-b border-neutral-200 pb-1 hover:border-neutral-900">
+                 lamine.kaou@gmail.com
                </a>
              </div>
-             
+
              <div>
-               <h3 className="text-xs font-bold uppercase tracking-widest mb-3">Socials</h3>
-               <div className="flex flex-col gap-2">
-                 {SOCIALS.map(s => (
-                   <a key={s.label} href={s.href} className="group flex items-center gap-3 text-base text-neutral-600 hover:text-neutral-900 transition-colors">
-                     {s.label} 
-                     <ArrowUpRight size={14} className="opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all" />
-                   </a>
-                 ))}
-               </div>
+               <h3 className="text-xs font-bold uppercase tracking-widest mb-3">WhatsApp</h3>
+               <a href="https://wa.me/213770333726" className="text-xl md:text-2xl hover:text-neutral-600 transition-colors border-b border-neutral-200 pb-1 hover:border-neutral-900">
+                 +213 770 333 726
+               </a>
+             </div>
+
+             <div>
+               <h3 className="text-xs font-bold uppercase tracking-widest mb-3">LinkedIn</h3>
+               <a href="https://www.linkedin.com/in/lamiine/" target="_blank" rel="noreferrer" className="group flex items-center gap-3 text-xl md:text-2xl hover:text-neutral-600 transition-colors">
+                 @lamiine
+                 <ArrowUpRight size={18} className="opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all" />
+               </a>
              </div>
            </div>
         </div>
